@@ -16,6 +16,17 @@
 	<name>TERRAN_GOLIATH</name>
 	<name>TERRAN_COMSAT</name>
 	<name>TERRAN_POD</name>
+	<name>TERRAN_SCV</name>
+	<name>TERRAN_SCV_1</name>
+	<name>TERRAN_SPIDER_1</name>
+	<!-- <name>TERRAN_SPIDER_2</name>
+	<name>TERRAN_SPIDER_3</name> -->
+	<name>TERRAN_DEFENSE_1</name>
+	<name>TERRAN_DEFENSE_2</name>
+	<name>TERRAN_DEFENSE_3</name>
+	<name>TERRAN_GOLIATH</name>
+	<name>TERRAN_COMSAT</name>
+	<name>TERRAN_POD</name>
 </blueprintList>
 
 <blueprintList name="TERRAN_DRONES_COMBAT">
@@ -28,12 +39,27 @@
 	<!-- <name>TERRAN_SPIDER_2</name>
 	<name>TERRAN_SPIDER_3</name> -->
 	<name>TERRAN_GOLIATH</name>
+		<name>TERRAN_SCV</name>
+	<name>TERRAN_SCV_1</name>
+	<name>TERRAN_SPIDER_1</name>
+	<!-- <name>TERRAN_SPIDER_2</name>
+	<name>TERRAN_SPIDER_3</name> -->
+	<name>TERRAN_GOLIATH</name>
 </blueprintList>
 
 <blueprintList name="TERRAN_DRONES_DEFENSE">
 	<name>TERRAN_DEFENSE_1</name>
 	<name>TERRAN_DEFENSE_2</name>
 	<name>TERRAN_DEFENSE_3</name>
+		<name>TERRAN_DEFENSE_1</name>
+	<name>TERRAN_DEFENSE_2</name>
+	<name>TERRAN_DEFENSE_3</name>
+</blueprintList>
+
+<blueprintList name="LIST_DRONE_TERRAN_POD">
+    <name>TERRAN_POD</name>
+	<name>TERRAN_POD</name>
+	<name>TERRAN_POD</name>
 </blueprintList>
 </FTL>
 <!--********************		WEAPON LISTS			*******************-->
@@ -63,11 +89,52 @@
 	<name>GEMINI_SYS_1</name>
 	<name>GEMINI_SYS_2</name>
 	<name>TERRAN_BEAM_IRRADIATE</name>
+	<name>TERRAN_BEAM_IRRADIATE_LITE</name>
 	<name>EMP_MISSILE</name>
-	<name>TERRAN_MISSILE_HALO</name>
+	<name>TERRAN_MISSILE_HALO_E</name>
+	<name>TERRAN_BURST_LASER_1</name>
+	<name>TERRAN_BURST_LASER_2</name>
+	<name>TERRAN_BURST_LASER_3</name>
+	<name>TERRAN_BURST_LASER_HEAVY_1</name>
+	<name>TERRAN_BURST_LASER_HEAVY_2</name>
+	<name>TERRAN_LASER_BATTERY_1</name>
+	<name>TERRAN_LASER_BATTERY_2</name>
+	<name>TERRAN_LASER_BATTERY_3</name>
+	<name>TERRAN_LASER_BATTERY_HEAVY_1</name>
+	<name>TERRAN_LASER_BATTERY_HEAVY_2</name>
+	<name>GEMINI_FIRE_1</name>
+	<name>GEMINI_FIRE_2</name>
+	<name>GEMINI_FIRE_3</name>
+	<name>GEMINI_ION_1</name>
+	<name>GEMINI_ION_2</name>
+	<name>GEMINI_ION_3</name>
+	<name>GEMINI_BREACH_1</name>
+	<name>GEMINI_BREACH_2</name>
+	<name>GEMINI_BREACH_3</name>
+	<name>GEMINI_HULL_1</name>
+	<name>GEMINI_HULL_2</name>
+	<name>GEMINI_SYS_1</name>
+	<name>GEMINI_SYS_2</name>
+	<name>TERRAN_BEAM_IRRADIATE</name>
+	<name>TERRAN_BEAM_IRRADIATE_LITE</name>
+	<name>EMP_MISSILE</name>
+	<name>TERRAN_MISSILE_HALO_E</name>
 </blueprintList>
 
 <blueprintList name="TERRAN_GEMINI_WEAPONS">
+	<name>GEMINI_FIRE_1</name>
+	<name>GEMINI_FIRE_2</name>
+	<name>GEMINI_FIRE_3</name>
+	<name>GEMINI_ION_1</name>
+	<name>GEMINI_ION_2</name>
+	<name>GEMINI_ION_3</name>
+	<name>GEMINI_BREACH_1</name>
+	<name>GEMINI_BREACH_2</name>
+	<name>GEMINI_BREACH_3</name>
+	<name>GEMINI_HULL_1</name>
+	<name>GEMINI_HULL_2</name>
+	<name>GEMINI_SYS_1</name>
+	<name>GEMINI_SYS_2</name>
 	<name>GEMINI_FIRE_1</name>
 	<name>GEMINI_FIRE_2</name>
 	<name>GEMINI_FIRE_3</name>
@@ -85,6 +152,16 @@
 
 <blueprintList name="TERRAN_LASER_WEAPONS">
 	<name>TERRAN_BURST_LASER_1</name>
+	<name>TERRAN_BURST_LASER_2</name>
+	<name>TERRAN_BURST_LASER_3</name>
+	<name>TERRAN_BURST_LASER_HEAVY_1</name>
+	<name>TERRAN_BURST_LASER_HEAVY_2</name>
+	<name>TERRAN_LASER_BATTERY_1</name>
+	<name>TERRAN_LASER_BATTERY_2</name>
+	<name>TERRAN_LASER_BATTERY_3</name>
+	<name>TERRAN_LASER_BATTERY_HEAVY_1</name>
+	<name>TERRAN_LASER_BATTERY_HEAVY_2</name>
+		<name>TERRAN_BURST_LASER_1</name>
 	<name>TERRAN_BURST_LASER_2</name>
 	<name>TERRAN_BURST_LASER_3</name>
 	<name>TERRAN_BURST_LASER_HEAVY_1</name>
@@ -232,6 +309,7 @@
 	<name>TERRAN_SHIP_BATTLECRUISER_A</name>
 	<name>TERRAN_SHIP_VALKYRIE_A</name>
 	<name>TERRAN_SHIP_VALKYRIE_B</name>
+	<name>TERRAN_SHIP_VALKYRIE_C</name>
 </blueprintList>
 <blueprintList name="LIST_TERRAN_SHIPS_NON_AMBUSH">
 	<name>TERRAN_SHIP_WRAITH_B</name>
@@ -579,11 +657,11 @@
 		<doors power="1" max="2" room="3" start="true" />
 		<drones power="2" max="4" room="8" start="false" />
 		<engines power="1" max="3" room="7" start="true" />
-		<medbay power="1" max="3" room="4" start="false" />
+		<medbay power="1" max="1" room="4" start="false" />
 		<oxygen power="1" max="1" room="1" start="true" />
 		<pilot power="1" max="1" room="11" start="true" />
-		<lily_system_bracers power="2" max="5" room="6" start="true" />
-		<weapons power="3" max="9" room="5" start="true" />
+		<lily_system_bracers power="4" max="5" room="6" start="true" />
+		<weapons power="3" max="12" room="5" start="true" />
 	</systemList>
 	<weaponSlots>4</weaponSlots>
 	<droneSlots>2</droneSlots>
@@ -627,16 +705,14 @@
 
 <shipBlueprint name="TERRAN_SHIP_VESSEL_A" layout="TERRAN_SHIP_VESSEL_A" img="TERRAN_SHIP_VESSEL_A">
 	<class id="text_TERRAN_SCIENCE_class"/>
-	<minSector>1</minSector>
 	<maxSector>6</maxSector>
 	<systemList>
 		<doors power="1" max="2" room="2" start="false" />
 		<drones power="1" max="6" room="7" start="true" />
 		<engines power="1" max="3" room="5" start="true" />
 		<medbay power="1" max="3" room="4" start="false" />
-		<oxygen power="1" max="3" room="1" start="true" />
+		<oxygen power="1" max="1" room="1" start="true" />
 		<pilot power="1" max="2" room="8" start="true" />
-		<sensors power="1" max="3" room="0" start="true" />
 		<lily_system_bracers power="1" max="3" room="3" start="true" />
 		<weapons power="1" max="6" room="6" start="true" />
 	</systemList>
@@ -663,9 +739,8 @@
 		<engines power="1" max="3" room="5" start="true" />
 		<hacking power="1" max="3" room="8" start="true" />
 		<medbay power="1" max="3" room="4" start="false" />
-		<oxygen power="1" max="3" room="1" start="true" />
+		<oxygen power="1" max="1" room="1" start="true" />
 		<pilot power="1" max="2" room="9" start="true" />
-		<sensors power="2" max="3" room="0" start="true" />
 		<lily_system_bracers power="1" max="3" room="3" start="true" />
 		<weapons power="2" max="7" room="6" start="true" />
 	</systemList>
@@ -692,9 +767,8 @@
 		<engines power="1" max="3" room="5" start="true" />
 		<medbay power="1" max="3" room="4" start="false" />
 		<mind power="1" max="1" room="9" start="true" />
-		<oxygen power="1" max="3" room="1" start="true" />
+		<oxygen power="1" max="1" room="1" start="true" />
 		<pilot power="1" max="2" room="8" start="true" />
-		<sensors power="1" max="3" room="0" start="true" />
 		<lily_system_bracers power="2" max="6" room="3" start="true" />
 		<weapons power="2" max="7" room="6" start="true" />
 	</systemList>
@@ -717,14 +791,13 @@
 	<maxSector>8</maxSector>
 	<systemList>
 		<doors power="1" max="2" room="2" start="false" />
-		<drones power="3" max="8" room="7" start="true" />
+		<drones power="1" max="4" room="7" start="true" />
 		<engines power="1" max="3" room="5" start="true" />
 		<hacking power="1" max="3" room="8" start="false" />
-		<medbay power="1" max="3" room="4" start="false" />
+		<medbay power="1" max="1" room="4" start="false" />
 		<mind power="1" max="1" room="10" start="false" />
-		<oxygen power="2" max="3" room="1" start="true" />
+		<oxygen power="1" max="1" room="1" start="true" />
 		<pilot power="1" max="1" room="9" start="true" />
-		<sensors power="2" max="3" room="0" start="true" />
 		<lily_system_bracers power="2" max="4" room="3" start="true" />
 		<weapons power="3" max="8" room="6" start="true" />
 	</systemList>
@@ -775,24 +848,24 @@
 	<systemList>
 		<cloaking power="1" max="1" room="10" start="false" />
 		<clonebay power="1" max="3" room="1" start="false" />
-		<doors power="1" max="3" room="8" start="true" />
-		<drones power="1" max="4" room="2" start="false" />
-		<engines power="2" max="4" room="6" start="true" />
-		<hacking power="1" max="3" room="9" start="false" />
-		<medbay power="1" max="3" room="1" start="true" />
-		<oxygen power="1" max="3" room="4" start="true" />
+		<doors power="1" max="2" room="8" start="true" />
+		<drones power="1" max="1" room="2" start="true" />
+		<engines power="1" max="4" room="6" start="true" />
+		<!-- <hacking power="1" max="3" room="9" start="false" /> -->
+		<medbay power="1" max="1" room="1" start="true" />
+		<oxygen power="1" max="1" room="4" start="true" />
 		<pilot power="1" max="2" room="0" start="true" />
-		<sensors power="1" max="3" room="7" start="true" />
 		<lily_system_bracers power="1" max="3" room="5" start="true" />
-		<teleporter power="1" max="3" room="3" start="false" />
-		<weapons power="1" max="4" room="9" start="false" />
+		<!-- <weapons power="1" max="4" room="9" start="false" /> -->
 	</systemList>
 	<weaponSlots>2</weaponSlots>
 	<droneSlots>1</droneSlots>
 	<weaponList missiles="6" count="2" load="TERRAN_STANDARD_WEAPONS" />
-	<droneList drones="2" count="2" load="TERRAN_DRONES_INTERNAL" />
+	<droneList drones="1" count="1">
+		<drone name="TERRAN_POD" />
+	</droneList>
 	<health amount="8" />
-	<maxPower amount="6" />
+	<maxPower amount="8" />
 	<crewCount amount="4" max="6" class="LIST_CREW_TERRAN_DROPSHIP" />
 	<boardingAI>sabotage</boardingAI>
 	<aug name="TERRAN_SHIP" />
@@ -839,7 +912,7 @@
 		<medbay power="1" max="3" room="3" start="false" />
 		<oxygen power="1" max="3" room="0" start="true" />
 		<pilot power="1" max="3" room="1" start="true" />
-		<lily_system_bracers power="1" max="3" room="7" start="true" />
+		<lily_system_bracers power="2" max="4" room="7" start="true" />
 		<weapons power="2" max="6" room="4" start="true" />
 	</systemList>
 	<weaponSlots>2</weaponSlots>
@@ -847,7 +920,7 @@
 	<weaponList missiles="10" count="2" load="TERRAN_STANDARD_WEAPONS" />
 	<droneList drones="3" count="1" load="TERRAN_DRONES_INTERNAL" />
 	<health amount="8" />
-	<maxPower amount="7" />
+	<maxPower amount="6" />
 	<crewCount amount="2" max="4" class="LIST_CREW_TERRAN_VALKYRIE" />
 	<boardingAI>sabotage</boardingAI>
 	<aug name="TERRAN_SHIP" />
@@ -859,17 +932,46 @@
 	<minSector>3</minSector>
 	<maxSector>8</maxSector>
 	<systemList>
-		<artillery power="1" max="2" room="4" start="true" weapon="TERRAN_LASER_BATTERY_HEAVY_1" />
-		<artillery power="1" max="2" room="12" start="true" weapon="TERRAN_LASER_BATTERY_HEAVY_1" />
-		<battery power="1" max="2" room="8" start="false" />
-		<clonebay power="1" max="3" room="3" start="false" />
-		<doors power="1" max="3" room="2" start="false" />
+		<artillery power="1" max="2" room="4" start="true" weapon="TERRAN_BURST_LASER_HEAVY_1" />
+		<artillery power="1" max="2" room="12" start="true" weapon="TERRAN_BURST_LASER_HEAVY_1" />
+		<clonebay power="1" max="1" room="3" start="false" />
+		<doors power="1" max="2" room="2" start="false" />
 		<drones power="1" max="3" room="5" start="false" />
 		<engines power="2" max="4" room="7" start="true" />
-		<medbay power="1" max="3" room="11" start="false" />
+		<medbay power="1" max="1" room="11" start="false" />
 		<oxygen power="1" max="1" room="9" start="true" />
-		<pilot power="1" max="3" room="1" start="true" />
-		<sensors power="1" max="1" room="0" start="true" />
+		<pilot power="1" max="2" room="1" start="true" />
+		<lily_system_bracers power="2" max="4" room="6" start="true" />
+		<!-- <weapons power="6" max="18 " room="13" start="true" /> -->
+	</systemList>
+	<weaponSlots>2</weaponSlots>
+	<droneSlots>1</droneSlots>
+	<weaponSlots>4</weaponSlots>
+<weaponList missiles="10" count="3">
+    <weapon name="TERRAN_MISSILE_HALO_E" />
+    <weapon name="TERRAN_MISSILE_HALO_E" />
+</weaponList>
+	<droneList drones="3" count="1" load="TERRAN_DRONES_INTERNAL" />
+	<health amount="10" />
+	<maxPower amount="6" />
+	<crewCount amount="2" max="6" class="LIST_CREW_TERRAN_VALKYRIE" />
+	<boardingAI>sabotage</boardingAI>
+	<aug name="TERRAN_SHIP" />
+	<aug name="TERRAN_SHIP_ARMOR_MEDIUM" />
+</shipBlueprint>
+
+<shipBlueprint name="TERRAN_SHIP_VALKYRIE_C" layout="TERRAN_SHIP_VALKYRIE_B" img="TERRAN_SHIP_VALKYRIE_B">
+	<class id="text_TERRAN_ASSAULT_class"/>
+	<minSector>3</minSector>
+	<maxSector>8</maxSector>
+	<systemList>
+		<clonebay power="1" max="1" room="3" start="false" />
+		<doors power="1" max="2" room="2" start="false" />
+		<drones power="1" max="3" room="5" start="false" />
+		<engines power="2" max="4" room="7" start="true" />
+		<medbay power="1" max="1" room="11" start="false" />
+		<oxygen power="1" max="1" room="9" start="true" />
+		<pilot power="1" max="2" room="1" start="true" />
 		<lily_system_bracers power="2" max="4" room="6" start="true" />
 		<weapons power="6" max="18 " room="13" start="true" />
 	</systemList>
@@ -877,12 +979,12 @@
 	<droneSlots>1</droneSlots>
 	<weaponSlots>4</weaponSlots>
 <weaponList missiles="10" count="3">
-    <weapon name="TERRAN_MISSILE_HALO" />
-    <weapon name="TERRAN_MISSILE_HALO" />
+    <weapon name="TERRAN_MISSILE_HALO_E" />
+    <weapon name="TERRAN_MISSILE_HALO_E" />
 </weaponList>
 	<droneList drones="3" count="1" load="TERRAN_DRONES_INTERNAL" />
 	<health amount="10" />
-	<maxPower amount="40" />
+	<maxPower amount="6" />
 	<crewCount amount="2" max="6" class="LIST_CREW_TERRAN_VALKYRIE" />
 	<boardingAI>sabotage</boardingAI>
 	<aug name="TERRAN_SHIP" />
@@ -927,7 +1029,7 @@
 	<minSector>1</minSector>
 	<maxSector>8</maxSector>
 	<systemList>
-		<artillery power="1" max="4" room="1" start="false" weapon="TERRAN_MISSILE_HALO" />
+		<!-- <artillery power="1" max="4" room="1" start="false" weapon="TERRAN_MISSILE_HALO" /> -->
 		<clonebay power="1" max="3" room="0" start="true" />
 		<doors power="1" max="3" room="4" start="true" />
 		<drones power="1" max="10" room="2" start="true" />

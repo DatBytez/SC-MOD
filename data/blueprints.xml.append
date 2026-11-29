@@ -2063,6 +2063,59 @@ END OF SUBSYSTEMS
 	<weaponArt>terran_missile_charge</weaponArt>
 	<iconImage>missile_charge</iconImage>
 </weaponBlueprint>
+
+<weaponBlueprint name="TERRAN_MISSILE_HALO_E">
+	<type>BURST</type>
+	<flavorType>Missile</flavorType>
+	<drone_targetable>1</drone_targetable>
+	<title id="weapon_TERRAN_MISSILE_HALO_title"/>
+	<tip>tip_sc_chainstep</tip>
+	<short id="weapon_TERRAN_MISSILE_HALO_short"/>
+	<desc id="weapon_TERRAN_MISSILE_HALO_desc"/>
+	<tooltip id="tooltip_sc_unused"/>
+	<radius>35</radius>
+	<accuracyMod>100</accuracyMod>
+	<missiles>4</missiles>
+	<damage>1</damage>
+	<shots>3</shots>
+	<sp>5</sp>
+	<fireChance>1</fireChance>
+	<breachChance>1</breachChance>
+	<drone_targetable>1</drone_targetable>
+	<speed>35</speed>
+	<power>3</power>
+	<cooldown>13</cooldown>
+	<sc-chainstep stat="fireThreshold" value="6"/>
+    <sc-chainstep stat="chainStep" value="3"/>
+    <sc-chainstep stat="missileBase" value="3"/>
+    <sc-chainstep stat="missileCost" value="-1"/>
+	<sc-chainstep stat="radius" value="15"/>
+	<sc-halo/>
+	<cost>65</cost>
+	<rarity>0</rarity>
+	<projectiles>
+		<projectile count="1" fake="false">terran_halo_projectile</projectile>
+		<projectile count="2" fake="true">terran_halo_projectile</projectile>
+	</projectiles>
+	<explosion>terran_halo_hit</explosion>
+	<launchSounds>
+		<sound>smallMissile1</sound>
+		<sound>smallMissile2</sound>
+	</launchSounds>
+	<hitShipSounds>
+		<sound>smallExplosion</sound>
+	</hitShipSounds>
+	<hitShieldSounds>
+		<sound>hitShield1</sound>
+		<sound>hitShield2</sound>
+		<sound>hitShield3</sound>
+	</hitShieldSounds>
+	<missSounds>
+		<sound>miss</sound>
+	</missSounds>
+	<weaponArt>terran_missile_charge</weaponArt>
+	<iconImage>missile_charge</iconImage>
+</weaponBlueprint>
 </FTL>
 <!-- ===============	LONGBOLT MISSILES		=============== -->
 <FTL>
@@ -2894,6 +2947,7 @@ END OF SUBSYSTEMS
     <desc id="text_PLAYER_SHIP_TERRAN_BATTLECRUISER_desc"/>
 	<systemList>
 		<artillery max="4" power="1" room="0" start="true" weapon="ARTILLERY_YAMATO_LASER" img="sc_room_artillery_1" />
+		<cloaking power="1" room="0" start="false" img="sc_room_artillery_1" />
 		<lily_system_bracers power="2" room="18" start="true" />
 		<battery power="1" room="15" start="false" img="sc_room_battery_1" />
 		<clonebay power="1" room="8" start="false">
@@ -2933,7 +2987,7 @@ END OF SUBSYSTEMS
 				<number>0</number>
 			</slot>
 		</sensors>
-		<teleporter power="1" room="13" start="false" />
+		<teleporter power="1" room="7" start="false" />
 		<weapons max="12" power="4" room="6" start="true" img="sc_room_weapons_1">
 			<slot>
 				<direction>left</direction>

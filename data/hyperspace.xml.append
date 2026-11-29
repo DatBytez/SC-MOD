@@ -1642,8 +1642,12 @@
 					<medbay/>
 				</exclusivityGroup>
 				<exclusivityGroup>
+					<cloaking/>
+					<artillery/>
+				</exclusivityGroup>					
+				<exclusivityGroup>
 					<drones/>
-					<hacking/>
+					<teleporter/>
 				</exclusivityGroup>				
 				<exclusivityGroup>
 					<shields/>
@@ -1723,6 +1727,46 @@
 			</exclusivityOverride>
 		</mod-append:customShip>
 	</mod:findLike>
+</FTL>
+
+<!-- ===============	ENEMY TERRAN VALKYRIE	=============== -->
+<FTL>
+	<mod:findLike type="ships">
+	<mod-append:ship name="TERRAN_SHIP_VALKYRIE_A" />
+		<mod-append:customShip name="TERRAN_SHIP_VALKYRIE_A">
+			<hiddenAug>TERRAN_SHIP</hiddenAug>
+			<crewLimit>7</crewLimit>
+			<systemLimit>8</systemLimit>
+			<subsystemLimit>5</subsystemLimit>
+			<exclusivityOverride>
+				<exclusivityGroup>
+					<clonebay/>
+					<medbay/>
+				</exclusivityGroup>
+				<exclusivityGroup>
+					<shields/>
+					<lily_system_bracers/>
+				</exclusivityGroup>
+			</exclusivityOverride>
+		</mod-append:customShip>
+	</mod:findLike>
+
+	<customShip name="TERRAN_SHIP_VALKYRIE_A">
+		<exclusivityOverride>
+			<exclusivityGroup>
+				<medbay/>
+				<clonebay/>
+			</exclusivityGroup>
+		</exclusivityOverride>
+	</customShip>
+	<customShip name="TERRAN_SHIP_DROPSHIP">
+		<exclusivityOverride>
+			<exclusivityGroup>
+				<medbay/>
+				<clonebay/>
+			</exclusivityGroup>
+		</exclusivityOverride>
+	</customShip>
 </FTL>
 <!--				 
 			<exclusivityOverride>
