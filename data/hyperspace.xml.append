@@ -2111,17 +2111,17 @@
 
 	<category type="DRONES" group="2">
         <customTitle>DRONES</customTitle>
-        <item/>
+        <item>
 			<blueprint>TERRAN_SCV</blueprint>
-        <item/>
+		</item>
         <chance>100</chance>
     </category>
 
     <category type="DRONES" group="2">
         <customTitle>DRONES</customTitle>
-        <item/>
+        <item>
 			<blueprint>TERRAN_GOLIATH</blueprint>
-        <item/>
+		</item>
         <chance>100</chance>
     </category>
 </customStore>
