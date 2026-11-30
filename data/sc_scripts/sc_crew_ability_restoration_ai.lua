@@ -11,6 +11,8 @@ local POWER_NAME = "SC_RESTORATION"
 local function needs_restoration(crew)
     if crew.fStunTime > 0 or crew.bMindControlled then return true end
 
+    if mods.sc.irradiate.is_active(crew) then return true end
+
     local _, silenced = crew.extend:CalculateStat(Hyperspace.CrewStat.SILENCED)
     return silenced
 end

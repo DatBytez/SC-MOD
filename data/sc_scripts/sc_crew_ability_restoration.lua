@@ -1,8 +1,8 @@
 --[[
 DESCRIPTION: Implements the Terran Restoration ability.
-        - Removes stun, mind control, silence, and erosion from the user's room.
+        - Removes stun, mind control, silence, Irradiate, and erosion from the user's room.
         - Silence remains suppressed until the original silence effect expires.
-DEPENDENCIES: sc_tag.lua
+DEPENDENCIES: sc_tag.lua, sc_weapon_irradiate.lua
 ]]
 
 local cleansedSilence = {}
@@ -19,6 +19,8 @@ local function cleanse_crew(crew)
     if silenced then
         cleansedSilence[crew.extend.selfId] = true
     end
+
+    mods.sc.irradiate.clear(crew)
 end
 
 script.on_internal_event(Defines.InternalEvents.CALCULATE_STAT_POST, function(crew, stat, _def, amount, value)
@@ -50,8 +52,6 @@ mods.sc.tag.on_power_activate("SC_RESTORATION", function(power, ship)
     if room then
         room.extend:StopErosion()
     end
-
-    -- TODO: When expanding room/tile cleansing, include hacking.
 
     return Defines.Chain.CONTINUE
 end)

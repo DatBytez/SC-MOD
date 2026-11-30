@@ -3229,7 +3229,7 @@
         <event>
             <text>You break from the traffic pattern and open fire. Docking clamps retract and the Starport redirects power to its combat systems.</text>
             <ship load="TERRAN_SHIP_STARPORT" hostile="true"/>
-            <triggeredEvent event="SC_TERRAN_STARPORT_REINFORCEMENTS" time="60" thisFight="true" clearOnJump="true"/>
+            <triggeredEvent event="SC_TERRAN_STARPORT_REINFORCEMENTS" time="30" thisFight="true" clearOnJump="true"/>
         </event>
     </choice>
 

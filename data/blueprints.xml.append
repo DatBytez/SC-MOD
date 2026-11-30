@@ -1830,30 +1830,6 @@ END OF SUBSYSTEMS
 	<rarity>0</rarity>
 	<accuracyMod>100</accuracyMod>
 	<explosion>sc_irradiate</explosion>
-    <statBoosts>
-		<statBoost name="statBoost">
-			<statBoost name="trueHealAmount">
-				<boostType>FLAT</boostType>
-				<amount>-1</amount>
-				<shipTarget>CURRENT_ROOM</shipTarget>
-				<crewTarget>ALL</crewTarget>
-				<droneTarget>CREW</droneTarget>
-				<affectsSelf>true</affectsSelf>
-				<priority>-100</priority>
-				<duration>25</duration>
-				<blackList>
-					<blueprintList load="SC_LIST_CREW_DRONES"/>
-				</blackList>
-				<maxStacks>10</maxStacks>
-				<boostAnim>sc_irradiate</boostAnim>
-			</statBoost>
-
-			<shipTarget>ALL</shipTarget>
-			<crewTarget>ALL</crewTarget>
-			<droneTarget>CREW</droneTarget>
-			<duration>25</duration>
-			<maxStacks>10</maxStacks>
-		</statBoost>
     </statBoosts>
 </weaponBlueprint>
 
@@ -1868,31 +1844,6 @@ END OF SUBSYSTEMS
 	<rarity>0</rarity>
 	<accuracyMod>100</accuracyMod>
 	<explosion>sc_irradiate</explosion>
-    <statBoosts>
-		<statBoost name="statBoost">
-			<statBoost name="trueHealAmount">
-				<boostType>FLAT</boostType>
-				<amount>-2</amount>
-				<shipTarget>CURRENT_ROOM</shipTarget>
-				<crewTarget>ALL</crewTarget>
-				<droneTarget>CREW</droneTarget>
-				<affectsSelf>true</affectsSelf>
-				<priority>-100</priority>
-				<duration>25</duration>
-				<blackList>
-					<blueprintList load="SC_LIST_CREW_DRONES"/>
-				</blackList>
-				<maxStacks>10</maxStacks>
-				<boostAnim>sc_irradiate</boostAnim>
-			</statBoost>
-			
-			<shipTarget>ALL</shipTarget>
-			<crewTarget>ALL</crewTarget>
-			<droneTarget>CREW</droneTarget>
-			<duration>25</duration>
-			<maxStacks>10</maxStacks>
-		</statBoost>
-    </statBoosts>
 </weaponBlueprint>
 
 <weaponBlueprint name="TERRAN_IRRADIATE_EROSION_3">
@@ -1906,31 +1857,6 @@ END OF SUBSYSTEMS
 	<rarity>0</rarity>
 	<accuracyMod>100</accuracyMod>
 	<explosion>sc_irradiate</explosion>
-    <statBoosts>
-		<statBoost name="statBoost">
-			<statBoost name="trueHealAmount">
-				<boostType>FLAT</boostType>
-				<amount>-3</amount>
-				<shipTarget>CURRENT_ROOM</shipTarget>
-				<crewTarget>ALL</crewTarget>
-				<droneTarget>CREW</droneTarget>
-				<affectsSelf>true</affectsSelf>
-				<priority>-100</priority>
-				<duration>25</duration>
-				<blackList>
-					<blueprintList load="SC_LIST_CREW_DRONES"/>
-				</blackList>
-				<maxStacks>10</maxStacks>
-				<boostAnim>sc_irradiate</boostAnim>
-			</statBoost>
-
-			<shipTarget>ALL</shipTarget>
-			<crewTarget>ALL</crewTarget>
-			<droneTarget>CREW</droneTarget>
-			<duration>25</duration>
-			<maxStacks>10</maxStacks>
-		</statBoost>
-    </statBoosts>
 </weaponBlueprint>
 
 <weaponBlueprint name="TERRAN_IRRADIATE_EROSION_4">
@@ -1944,31 +1870,6 @@ END OF SUBSYSTEMS
 	<rarity>0</rarity>
 	<accuracyMod>100</accuracyMod>
 	<explosion>sc_irradiate</explosion>
-    <statBoosts>
-		<statBoost name="statBoost">
-			<statBoost name="trueHealAmount">
-				<boostType>FLAT</boostType>
-				<amount>-4</amount>
-				<shipTarget>CURRENT_ROOM</shipTarget>
-				<crewTarget>ALL</crewTarget>
-				<droneTarget>CREW</droneTarget>
-				<affectsSelf>true</affectsSelf>
-				<priority>-100</priority>
-				<duration>25</duration>
-				<blackList>
-					<blueprintList load="SC_LIST_CREW_DRONES"/>
-				</blackList>
-				<maxStacks>10</maxStacks>
-				<boostAnim>sc_irradiate</boostAnim>
-			</statBoost>
-
-			<shipTarget>ALL</shipTarget>
-			<crewTarget>ALL</crewTarget>
-			<droneTarget>CREW</droneTarget>
-			<duration>25</duration>
-			<maxStacks>10</maxStacks>
-		</statBoost>
-    </statBoosts>
 </weaponBlueprint>
 
 <weaponBlueprint name="TERRAN_IRRADIATE_EROSION_5">
@@ -1982,31 +1883,6 @@ END OF SUBSYSTEMS
 	<rarity>0</rarity>
 	<accuracyMod>100</accuracyMod>
 	<explosion>sc_irradiate</explosion>
-    <statBoosts>
-		<statBoost name="statBoost">
-			<statBoost name="trueHealAmount">
-				<boostType>FLAT</boostType>
-				<amount>-5</amount>
-				<shipTarget>CURRENT_ROOM</shipTarget>
-				<crewTarget>ALL</crewTarget>
-				<droneTarget>CREW</droneTarget>
-				<affectsSelf>true</affectsSelf>
-				<priority>-100</priority>
-				<duration>25</duration>
-				<blackList>
-					<blueprintList load="SC_LIST_CREW_DRONES"/>
-				</blackList>
-				<maxStacks>3</maxStacks>
-				<boostAnim>sc_irradiate</boostAnim>
-			</statBoost>
-		
-			<shipTarget>ALL</shipTarget>
-			<crewTarget>ALL</crewTarget>
-			<droneTarget>CREW</droneTarget>
-			<duration>25</duration>
-			<maxStacks>10</maxStacks>
-		</statBoost>
-    </statBoosts>
 </weaponBlueprint>
 </FTL>
 <!-- ===============	HALO MISSILES			=============== -->
