@@ -29,6 +29,7 @@
 <renameShipInRun enabled="true" allowButton="true"/>
 <customTextStyle enabled="true"/>
 <shipGenerators/>
+<forceDlc enabled="false"/>
     
 
 <alternateOxygenRendering enabled="false">
@@ -680,6 +681,9 @@
 			</powerSounds>
 			<req type="enemy">
 				<enemyInRoom />
+				<blackList enemy="true">
+					<sc_target/>
+				</blackList>
 			</req>
 			<activateWhenReady enemiesOnly="true">true</activateWhenReady>
 			<friendlyFire>false</friendlyFire>
@@ -1750,23 +1754,6 @@
 			</exclusivityOverride>
 		</mod-append:customShip>
 	</mod:findLike>
-
-	<customShip name="TERRAN_SHIP_VALKYRIE_A">
-		<exclusivityOverride>
-			<exclusivityGroup>
-				<medbay/>
-				<clonebay/>
-			</exclusivityGroup>
-		</exclusivityOverride>
-	</customShip>
-	<customShip name="TERRAN_SHIP_DROPSHIP">
-		<exclusivityOverride>
-			<exclusivityGroup>
-				<medbay/>
-				<clonebay/>
-			</exclusivityGroup>
-		</exclusivityOverride>
-	</customShip>
 </FTL>
 <!--				 
 			<exclusivityOverride>

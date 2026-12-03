@@ -15,6 +15,10 @@ local DRONE_LIST_PAIRS = {
 }
 
 script.on_internal_event(Defines.InternalEvents.GENERATOR_CREATE_SHIP, function(name, sector, event, blueprint, ship)
+    if Hyperspace.Settings.bDlcEnabled then
+        return Defines.Chain.CONTINUE, sector, event, blueprint, ship
+    end
+
     local originalWeaponList = blueprint.loadWeapons
     local originalDroneList = blueprint.loadDrones
 

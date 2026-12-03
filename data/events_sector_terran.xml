@@ -562,7 +562,7 @@
         <event>
             <text>Upgrading Marine</text>
             <item_modify>
-                <item type="scrap" min="-5" max="-15"/>
+                <item type="scrap" min="-15" max="-5"/>
             </item_modify>
             <transformRace class="terran_marine">terran_marine_1</transformRace>
         </event>
@@ -573,7 +573,7 @@
         <event>
             <text>Upgrading Medic</text>
             <item_modify>
-                <item type="scrap" min="-5" max="-15"/>
+                <item type="scrap" min="-15" max="-5"/>
             </item_modify>
             <transformRace class="terran_medic">terran_medic_1</transformRace>
         </event>
@@ -584,7 +584,7 @@
         <event>
             <text>Changing ability</text>
             <item_modify>
-                <item type="scrap" min="-5" max="-10"/>
+                <item type="scrap" min="-10" max="-5"/>
             </item_modify>
             <transformRace class="terran_medic_1">terran_medic_2</transformRace>
         </event>
@@ -595,7 +595,7 @@
         <event>
             <text>Changing ability.</text>
             <item_modify>
-                <item type="scrap" min="-5" max="-10"/>
+                <item type="scrap" min="-10" max="-5"/>
             </item_modify>
             <transformRace class="terran_medic_1">terran_medic_1</transformRace>
         </event>
@@ -606,7 +606,7 @@
         <event>
             <text>Upgrading Firebat.</text>
             <item_modify>
-                <item type="scrap" min="-5" max="-15"/>
+                <item type="scrap" min="-15" max="-5"/>
             </item_modify>
             <transformRace class="terran_firebat">terran_firebat_1</transformRace>
         </event>
@@ -617,7 +617,7 @@
         <event>
             <text>Upgrading Ghost.</text>
             <item_modify>
-                <item type="scrap" min="-5" max="-15"/>
+                <item type="scrap" min="-15" max="-5"/>
             </item_modify>
             <transformRace class="terran_ghost">terran_ghost_1</transformRace>
         </event>
@@ -628,7 +628,7 @@
         <event>
             <text>Changing ability.</text>
             <item_modify>
-                <item type="scrap" min="-5" max="-10"/>
+                <item type="scrap" min="-10" max="-5"/>
             </item_modify>
             <transformRace class="terran_ghost_1">terran_ghost_2</transformRace>
         </event>
@@ -639,7 +639,7 @@
         <event>
             <text>Changing ability.</text>
             <item_modify>
-                <item type="scrap" min="-5" max="-10"/>
+                <item type="scrap" min="-10" max="-5"/>
             </item_modify>
             <transformRace class="terran_ghost_1">terran_ghost_2</transformRace>
         </event>
@@ -650,7 +650,7 @@
         <event>
             <text>Training Civilian.</text>
             <item_modify>
-                <item type="scrap" min="-25" max="-40"/>
+                <item type="scrap" min="-40" max="-25"/>
             </item_modify>
             <transformRace class="terran_civilian">terran_ghost</transformRace>
         </event>
